@@ -1,0 +1,18 @@
+# Compiled binaries / build artifacts
+image_batch
+image_batch.exe
+image_batch.lib
+image_batch.exp
+*.obj
+*.o
+src/smoke.exe
+src/*.exp
+src/*.lib
+
+# Re-downloadable dataset archive (regenerate with scripts/prepare_dataset.py)
+data/BSDS300-images.tgz
+
+# Editor / OS noise
+.vscode/
+.DS_Store
+Thumbs.db

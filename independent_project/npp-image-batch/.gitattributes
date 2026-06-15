@@ -1,0 +1,16 @@
+# Keep binary assets byte-exact: never apply end-of-line conversion to them.
+# (PGM/PNG are binary; CRLF translation would corrupt the pixel payload.)
+*.pgm   binary
+*.png   binary
+*.tgz   binary
+
+# Source and text files use LF in the repository.
+*.cu    text eol=lf
+*.cpp   text eol=lf
+*.h     text eol=lf
+*.py    text eol=lf
+*.sh    text eol=lf
+*.md    text eol=lf
+Makefile text eol=lf
+*.csv   text eol=lf
+*.txt   text eol=lf

@@ -1,0 +1,15 @@
+# Compiled binaries / build artifacts
+*.exe
+*.obj
+*.o
+*.exp
+*.lib
+*.pdb
+
+# Editor / OS noise
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Per-project ignores (e.g. npp-image-batch/data/BSDS300-images.tgz) are kept
+# in nested .gitignore files alongside each project.

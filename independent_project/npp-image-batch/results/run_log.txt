@@ -1,0 +1,22 @@
+﻿GPU: NVIDIA GeForce RTX 3060 Laptop GPU (compute capability 8.6, 30 SMs)
+Found 200 image(s) in 'data/input'
+Gaussian mask: 5  edge threshold: 64
+
+  processed 25/200
+  processed 50/200
+  processed 75/200
+  processed 100/200
+  processed 125/200
+  processed 150/200
+  processed 175/200
+  processed 200/200
+
+
+==== Summary ====
+Images processed : 200 (0 failed)
+Total pixels     : 8755200 (8.7552 MP)
+GPU compute time : 176.912 ms
+Wall-clock time  : 624.457 ms
+GPU throughput   : 49.4889 MP/s
+Metrics CSV      : results/results.csv
+Output images    : data/output

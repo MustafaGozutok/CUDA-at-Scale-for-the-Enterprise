@@ -1,0 +1,9 @@
+# Protect binary assets from any end-of-line conversion on clone/checkout,
+# regardless of a contributor's core.autocrlf setting. (Translating bytes in
+# these files would corrupt them.)
+*.pgm   binary
+*.png   binary
+*.jpg   binary
+*.pdf   binary
+*.tgz   binary
+*.exe   binary
